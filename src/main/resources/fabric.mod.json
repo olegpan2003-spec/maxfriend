@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1, "id": "maxfriend", "version": "0.1.0", "name": "Макс",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.maxfriend.MaxMod"], "client": ["dev.maxfriend.client.MaxClient"] },
+  "depends": { "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
